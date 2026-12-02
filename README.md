@@ -1,5 +1,15 @@
 # ynab-buddy
 
+> [!IMPORTANT]
+> **ynab-buddy is archived.**
+>
+> YNAB now has a built-in CSV converter. You can drop your bank’s CSV into the YNAB web app and save the column mapping for future imports. If your bank and account are supported, Direct Import can fetch new transactions automatically. [File-Based Import guide](https://support.ynab.com/en_us/file-based-import-a-guide-Bkj4Sszyo) · [Direct Import guide](https://support.ynab.com/en_us/how-direct-import-works-H1IGYLgnxl)
+>
+> If you rely on custom CSV parsing or one-command imports across multiple accounts, ynab-buddy is still available [on npm](https://www.npmjs.com/package/ynab-buddy) and as a [download](https://github.com/nielsmaerten/ynab-buddy/releases). The app still works as before. Development has ended, and you’re welcome to fork it and customize it to your needs under the [MIT license](LICENSE).
+>
+> Happy budgeting!\
+> Niels
+
 ### Easily convert (csv) files from _any_ bank and upload them directly to your [YNAB](https://ynab.com) Budget.
 
 No more hassle with csv-converters and manual file uploads! Just download transactions from your bank, run ynab-buddy, and watch your transactions appear in YNAB.
